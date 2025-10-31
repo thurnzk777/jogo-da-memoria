@@ -1,0 +1,25 @@
+@charset "uft-8";
+
+
+*{
+    box-sizing: border-box;
+    margrin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: ´Arial´ ; sans-serif;
+    display: flex;
+    flex-direction: colum;
+    justify-content: flex start;
+    align-items: ceter;
+    min-height: 100vh;
+    background-color: #f0f8ff;
+    overflow-y: auto;
+    overflow: hidden;
+
+    }
+       game-conteiner  {
+        background-color: #e0f2f7;
+        
+       }
